@@ -1,0 +1,1 @@
+# https-site-resgatare.lovable.app
